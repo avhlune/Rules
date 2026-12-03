@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>规则目录</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fff;--fg:#1c1c1e;--muted:#8e8e93;--line:#ececef;--chip:#f2f2f7;--accent:#0a84ff;--accent-bg:#eaf3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--fg:#f2f2f7;--muted:#8e8e93;--line:#232326;--chip:#1c1c1e;--accent:#0a84ff;--accent-bg:#12243a}}
+html,body{margin:0;background:var(--bg);color:var(--fg);-webkit-text-size-adjust:100%}
+body{max-width:760px;margin:0 auto;font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;padding-bottom:40px}
+header{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line);padding:12px 16px 10px}
+h1{margin:0 0 8px;font-size:20px;letter-spacing:.2px}
+.search{position:relative}
+.search input{width:100%;height:42px;padding:0 36px 0 36px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--fg);font-size:16px;outline:none;-webkit-appearance:none}
+.search input:focus{border-color:var(--accent);background:var(--bg)}
+.search .icon{position:absolute;left:12px;top:11px;color:var(--muted);font-size:16px}
+.search .clr{position:absolute;right:6px;top:6px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:16px;display:none;cursor:pointer}
+.count{color:var(--muted);font-size:13px;margin-top:8px;display:flex;justify-content:space-between}
+main{padding:4px 16px 0}
+.row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.idx{color:var(--muted);font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;width:38px;flex:none}
+.name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.name mark{background:var(--accent-bg);color:var(--accent);border-radius:3px;padding:0 1px}
+.acts{display:flex;gap:6px;flex:none}
+a.btn{font-size:12.5px;padding:5px 9px;border-radius:8px;text-decoration:none;background:var(--chip);color:var(--fg);border:1px solid var(--line)}
+a.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+a.btn:active{opacity:.6}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>规则目录</h1>
+  <div class="search">
+    <span class="icon">⌕</span>
+    <input id="q" type="search" inputmode="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="搜索规则名，如 apple、115">
+    <button class="clr" id="clr" aria-label="清空">✕</button>
+  </div>
+  <div class="count"><span id="cnt">668 条</span><span>Surge / KeLee</span></div>
+</header>
+<main id="list"></main>
+<script>
+const NAMES = ["115", "12306", "1337x", "17173", "178", "17zuoye", "2KGames", "360", "36kr", "3Type", "3dm", "4399", "4Paradigm", "4chan", "51Job", "51nod", "56", "58TongCheng", "6JianFang", "6park", "8btc", "9News", "9to5", "ABC", "AFP", "ALJazeera", "AMD", "AMP", "AOL", "APKCombo", "ATTWatchTV", "Abema", "AbemaTV", "AcFun", "Accuweather", "Acer", "Acplay", "Actalis", "AdColony", "AdGuardSDNSFilter", "AddToAny", "Addthis", "Adidas", "Adobe", "AdobeActivation", "Advertising", "AdvertisingLite", "AdvertisingMiTV", "AdvertisingTest", "Aerogard", "Afdian", "Agora", "AiQiCha", "AirChina", "AirWick", "Akamai", "Ali213", "AliPay", "Alibaba", "All4", "Amazon", "AmazonCN", "AmazonIP", "AmazonPrimeVideo", "AmazonTrust", "Americasvoice", "AnTianKeJi", "Anaconda", "AnandTech", "Android", "Anime", "Anjuke", "Anonv", "Anthropic", "Antutu", "Apifox", "Apkpure", "AppLovin", "AppStore", "Apple", "AppleDaily", "AppleDev", "AppleFirmware", "AppleHardware", "AppleID", "AppleMail", "AppleMedia", "AppleMusic", "AppleNews", "AppleProxy", "AppleTV", "Arphic", "Asahi", "AsianMedia", "Atlassian", "Atomdata", "BBC", "BMW", "BOC", "BOCOM", "Bahamut", "BaiDuTieBa", "BaiFenDian", "BaiShanYunKeJi", "Baidu", "BaoFengYingYin", "BardAI", "Battle", "BeStore", "Beats", "BesTV", "Bestbuy", "BianFeng", "BiliBili", "BiliBiliIntl", "Binance", "Bing", "Blizzard", "BlockHttpDNS", "Bloomberg", "Blued", "BoXun", "Bootcss", "BrightCove", "BritboxUK", "Buypass", "ByteDance", "CAS", "CBS", "CCB", "CCTV", "CEB", "CETV", "CGB", "CHT", "CIBN", "CKJR", "CMB", "CNKI", "CNN", "CNNIC", "CSDN", "CWSeed", "CableTV", "CaiNiao", "CaiXinChuanMei", "Cake", "Camera360", "Canon", "ChengTongWangPan", "China", "ChinaASN", "ChinaDNS", "ChinaIPs", "ChinaIPsBGP", "ChinaIPs_No_IPv6", "ChinaMax", "ChinaMaxNoIP", "ChinaMaxNoMedia", "ChinaMax_No_IPv6", "ChinaMedia", "ChinaMobile", "ChinaNews", "ChinaNoMedia", "ChinaTelecom", "ChinaTest", "ChinaUnicom", "Chromecast", "ChuangKeTie", "ChunYou", "Cisco", "Civitai", "Classic", "Claude", "Cloudflare", "Cloudflarecn", "Clubhouse", "ClubhouseIP", "Cnet", "Collabora", "Comodo", "Contentful", "Coolapk", "Copilot", "Crypto", "Cryptocurrency", "CyberTrust", "DAZN", "DMM", "DNS", "DaMai", "Dailymail", "Dailymotion", "DanDanZan", "Dandanplay", "DangDang", "Dedao", "Deepin", "Deezer", "Dell", "Developer", "DiDi", "DiLianWangLuo", "DiSiFanShi", "DiabloIII", "DianCeWangKe", "DigiCert", "DigitalOcean", "DingTalk", "DingXiangYuan", "Direct", "Discord", "DiscoveryPlus", "Disney", "Disqus", "Docker", "Domob", "Dood", "DouBan", "DouYin", "Douyu", "Download", "Dropbox", "DtDNS", "Dubox", "Duckduckgo", "DuoWan", "Duolingo", "DynDNS", "Dynu", "EA", "EHGallery", "EastMoney", "EasyPrivacy", "Electron", "Eleme", "Embl", "Emby", "Emojipedia", "EncoreTVB", "Entrust", "Epic", "Espn", "FOXNOW", "FOXPlus", "Facebook", "FanFou", "FangZhengDianZi", "Faronics", "FeiZhu", "FengHuangWang", "FengXiaWangLuo", "Figma", "Fiio", "FindMy", "FitnessPlus", "FlipBoard", "Flurry", "Fox", "FreeCodeCamp", "FuboTV", "Funshion", "Game", "GaoDe", "Garena", "Geely", "Gemini", "Gettyimages", "Gigabyte", "GitBook", "GitHub", "GitLab", "Gitee", "Global", "GlobalMedia", "GlobalScholar", "GlobalSign", "Gog", "Google", "GoogleDrive", "GoogleEarth", "GoogleFCM", "GoogleSearch", "GoogleVoice", "GovCN", "Gucci", "GuiGuDongLi", "HBO", "HBOAsia", "HBOHK", "HBOUSA", "HKBN", "HKOpenTV", "HKedcity", "HP", "HWTV", "HaiNanHangKong", "HamiVideo", "HanYi", "HashiCorp", "Haveibeenpwned", "HeMa", "Hearthstone", "HeroesoftheStorm", "Heroku", "HibyMusic", "Hijacking", "Himalaya", "Hkgolden", "HoYoverse", "Hpplay", "HuYa", "HuaShuTV", "HuanJu", "Huawei", "Huffpost", "Hulu", "HuluJP", "HuluUSA", "HunanTV", "Hupu", "IBM", "ICBC", "IKEA", "IMDB", "IPTVMainland", "IPTVOther", "ITV", "Identrust", "Imgur", "Instagram", "Intel", "Intercom", "JOOX", "Japonx", "Jetbrains", "Jfrog", "JiGuangTuiSong", "JianGuoYun", "JianShu", "JinJiangWenXue", "JingDong", "Jquery", "Jsdelivr", "JueJin", "Jwplayer", "KKBOX", "KKTV", "KakaoTalk", "Kantv", "Keep", "KingSmith", "Kingsoft", "KouDaiShiShang", "Ku6", "KuKeMusic", "KuaiDi100", "KuaiShou", "KuangShi", "KugouKuwo", "LG", "Lan", "LanZouYun", "LastFM", "LastPass", "LeJu", "LeTV", "Lenovo", "LiTV", "LianMeng", "Limelight", "Line", "LineTV", "Linguee", "LinkedIn", "Linux", "LivePerson", "Logitech", "LondonReal", "LuDaShi", "LvMiLianChuang", "MEGA", "MIUIPrivacy", "MOMOShop", "MOOMusic", "MOOV", "Mail", "Mailru", "Majsoul", "Manorama", "Maocloud", "Marketing", "McDonalds", "MeWatch", "MeiTu", "MeiTuan", "MeiZu", "MiWu", "Microsoft", "MicrosoftEdge", "Migu", "MingLueZhaoHui", "Mogujie", "Mojitianqi", "Movefree", "Mozilla", "My5", "NBC", "NGA", "NGAA", "NTPService", "NYPost", "NYTimes", "NaSDDNS", "Naver", "NaverTV", "NetEase", "NetEaseMusic", "Netflix", "Niconico", "Nike", "Nikkei", "Nintendo", "NivodTV", "Notion", "NowE", "Npmjs", "Nvidia", "OKX", "OP", "OPPO", "Olevod", "OneDrive", "OnePlus", "OpenAI", "Opera", "Oracle", "Oreilly", "Origin", "OuPeng", "Overcast", "Overwatch", "PBS", "PCCW", "PChome", "PChomeTW", "PPTV", "PSBC", "Pandora", "PandoraTV", "ParamountPlus", "Patreon", "PayPal", "Peacock", "Picacg", "Picsee", "PikPak", "Pinduoduo", "PingAn", "Pinterest", "Pixiv", "Pixnet", "PlayStation", "PotatoChat", "PrimeVideo", "Privacy", "PrivateTracker", "Protonmail", "Proxy", "ProxyLite", "Pubmatic", "Purikonejp", "Python", "QiNiuYun", "QingCloud", "Qobuz", "Qualcomm", "QuickConnect", "Qyyjt", "RTHK", "Rakuten", "Rarbg", "Razer", "Reabble", "Reddit", "Riot", "Rockstar", "RuanMei", "SFExpress", "SMG", "SMZDM", "STUN", "Salesforce", "Samsung", "Scaleflex", "Scholar", "Sectigo", "ShangHaiJuXiao", "Shanling", "Sharethis", "ShenMa", "ShiJiChaoXing", "ShiNongZhiKe", "Shopee", "Shopify", "Sina", "Siri", "SkyGO", "Slack", "SlideShare", "Sling", "SmarTone", "Snap", "Sohu", "Sony", "SouFang", "SoundCloud", "SourceForge", "Spark", "Speedtest", "Spotify", "Stackexchange", "StarCraftII", "Starbucks", "Steam", "SteamCN", "Stripe", "SuNing", "SublimeText", "SuiShiChuanMei", "Supercell", "Synology", "SystemOTA", "TCL", "TIDAL", "TVB", "TVer", "TaiKang", "TaiWanGood", "TaiheMusic", "TapTap", "TeamViewer", "Teambition", "Teams", "Telegram", "TelegramNL", "TelegramSG", "TelegramUS", "Tencent", "TencentVideo", "TeraBox", "Tesla", "TestFlight", "ThomsonReuters", "Threads", "TianTianKanKan", "TianWeiChengXin", "TianYaForum", "TigerFintech", "TikTok", "Tmdb", "TongCheng", "TrustWave", "TruthSocial", "Tumblr", "Twitch", "Twitter", "U17", "UBI", "UC", "UCloud", "UKMedia", "UPYun", "USMedia", "Ubisoft", "Ubuntu", "Udacity", "UnionPay", "Unity", "VISA", "VK", "VOA", "Vancl", "Vercel", "Verisign", "Verizon", "VidolTV", "VikACG", "Viki", "Vimeo", "VipShop", "ViuTV", "Vivo", "Voxmedia", "W3schools", "WIX", "WanKaHuanJu", "WanMeiShiJie", "Wanfang", "WangSuKeJi", "WangXinKeJi", "WeChat", "WeTV", "WeType", "WeiZhiYunDong", "Weibo", "WenJuanXing", "Westerndigital", "Whatsapp", "WiFiMaster", "Wikimedia", "Wikipedia", "WildRift", "WoLai", "Wordpress", "WorldofWarcraft", "Wteam", "Xbox", "XiamiMusic", "XianYu", "XiaoGouKeJi", "XiaoHongShu", "XiaoMi", "XiaoYuanKeJi", "XieCheng", "XingKongWuXian", "XueErSi", "XueQiu", "Xunlei", "YYeTs", "Yandex", "YiChe", "YiXiaKeJi", "YiZhiBo", "YouMengChuangXiang", "YouTube", "YouTubeMusic", "YouZan", "Youku", "YuanFuDao", "YunFanJiaSu", "ZDNS", "Zalo", "Zee", "ZeeTV", "Zendesk", "ZhangYue", "ZhiYinManKe", "ZhiYunZhong", "Zhihu", "ZhongGuoShiHua", "ZhongWeiShiJi", "ZhongXingTongXun", "ZhongYuanYiShang", "ZhuanZhuan", "Zoho", "aiXcoder", "eBay", "friDay", "iCloud", "iCloudPrivateRelay", "iFlytek", "iQIYI", "iQIYIIntl", "iTalkBB", "ifanr", "myTVSUPER", "zhanqi"];
+const HUB = "https://hub.myfu.cn";
+const KEL = "https://rule.kelee.one/Loon/";
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+function surge(n){return HUB+"/file/_start_/"+KEL+n+".lsr/_end_/"+n+".list?target=surge-rule-set&type=rule-set"}
+const list = document.getElementById("list");
+const q = document.getElementById("q");
+const cnt = document.getElementById("cnt");
+const clr = document.getElementById("clr");
+let rows = NAMES.map((n,i)=>({n, i:i+1, l:n.toLowerCase()}));
+
+function render(items, term){
+  if(!items.length){ list.innerHTML = '<div class="empty">没有匹配的规则</div>'; return }
+  const t = term.trim().toLowerCase();
+  list.innerHTML = items.map(r=>{
+    let nm = esc(r.n);
+    if(t){ const k = r.l.indexOf(t); if(k>=0) nm = esc(r.n.slice(0,k))+'<mark>'+esc(r.n.slice(k,k+t.length))+'</mark>'+esc(r.n.slice(k+t.length)) }
+    return '<div class="row"><span class="idx">'+String(r.i).padStart(4,"0")+'</span>'
+      +'<span class="name">'+nm+'</span>'
+      +'<span class="acts"><a class="btn primary" href="'+surge(r.n)+'" target="_blank" rel="noopener">Surge</a>'
+      +'<a class="btn" href="'+KEL+r.n+'.lsr" target="_blank" rel="noopener">KeLee</a></span></div>'
+  }).join("");
+}
+function update(){
+  const t = q.value.trim().toLowerCase();
+  const terms = t.split(/\s+/).filter(Boolean);
+  const items = terms.length ? rows.filter(r=>terms.every(x=>r.l.includes(x))) : rows;
+  cnt.textContent = (terms.length ? items.length + " / " + rows.length : rows.length) + " 条";
+  clr.style.display = q.value ? "block" : "none";
+  render(items, terms.length===1 ? terms[0] : "");
+}
+q.addEventListener("input", update);
+clr.addEventListener("click", ()=>{ q.value=""; q.focus(); update() });
+document.addEventListener("keydown", e=>{
+  if(e.key==="/" && document.activeElement!==q){ e.preventDefault(); q.focus() }
+  if(e.key==="Escape" && document.activeElement===q){ q.value=""; update() }
+});
+update();
+</script>
+</body>
+</html>
