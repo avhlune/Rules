@@ -54,7 +54,7 @@ const HUB = "https://hub.myfu.cn";
 const KEL = "https://rule.kelee.one/Loon/";
 const surgeOf = n => LOCAL[n] || (HUB+"/file/_start_/"+KEL+n+".lsr/_end_/"+n+".list?target=surge-rule-set&type=rule-set");
 const keleeOf = n => LOCAL[n] ? null : KEL+n+".lsr";
-const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]));
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
 const list = document.getElementById("list");
 const q = document.getElementById("q");
 const cnt = document.getElementById("cnt");
