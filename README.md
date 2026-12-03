@@ -1,6 +1,6 @@
 # 规则目录
 
-| 序号 | KeLoo原规则 |
+| 序号 | KeLee规则 |
 |-----:|-----------|
 | 0001 | [115](https://rule.kelee.one/Loon/115.lsr) |
 | 0002 | [12306](https://rule.kelee.one/Loon/12306.lsr) |
