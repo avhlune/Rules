@@ -671,3 +671,4 @@
 | 0667 | [ifanr](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/ifanr.lsr/_end_/ifanr.list?target=surge-rule-set&type=rule-set) | 0667 | [ifanr](https://rule.kelee.one/Loon/ifanr.lsr) |
 | 0668 | [myTVSUPER](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/myTVSUPER.lsr/_end_/myTVSUPER.list?target=surge-rule-set&type=rule-set) | 0668 | [myTVSUPER](https://rule.kelee.one/Loon/myTVSUPER.lsr) |
 | 0669 | [zhanqi](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/zhanqi.lsr/_end_/zhanqi.list?target=surge-rule-set&type=rule-set) | 0669 | [zhanqi](https://rule.kelee.one/Loon/zhanqi.lsr) |
+| 0670 | [HongGuoDuanJu](https://raw.githubusercontent.com/yiyu12138/Rules/main/Surge/HongGuoDuanJu.list) | 0670 | — |
