@@ -27,7 +27,7 @@
 | 0023 | [9to5](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/9to5.lsr/_end_/9to5.list?target=surge-rule-set&type=rule-set) | 0023 | [9to5](https://rule.kelee.one/Loon/9to5.lsr) |
 | 0024 | [ABC](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/ABC.lsr/_end_/ABC.list?target=surge-rule-set&type=rule-set) | 0024 | [ABC](https://rule.kelee.one/Loon/ABC.lsr) |
 | 0025 | [AFP](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/AFP.lsr/_end_/AFP.list?target=surge-rule-set&type=rule-set) | 0025 | [AFP](https://rule.kelee.one/Loon/AFP.lsr) |
-| 0026 | [AI](https://raw.githubusercontent.com/yiyu12138/Rules/main/Surge/AI.list) | 0026 | — |
+| 0026 | [AI](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/AI.list) | 0026 | — |
 | 0027 | [ALJazeera](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/ALJazeera.lsr/_end_/ALJazeera.list?target=surge-rule-set&type=rule-set) | 0027 | [ALJazeera](https://rule.kelee.one/Loon/ALJazeera.lsr) |
 | 0028 | [AMD](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/AMD.lsr/_end_/AMD.list?target=surge-rule-set&type=rule-set) | 0028 | [AMD](https://rule.kelee.one/Loon/AMD.lsr) |
 | 0029 | [AMP](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/AMP.lsr/_end_/AMP.list?target=surge-rule-set&type=rule-set) | 0029 | [AMP](https://rule.kelee.one/Loon/AMP.lsr) |
@@ -671,4 +671,4 @@
 | 0667 | [ifanr](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/ifanr.lsr/_end_/ifanr.list?target=surge-rule-set&type=rule-set) | 0667 | [ifanr](https://rule.kelee.one/Loon/ifanr.lsr) |
 | 0668 | [myTVSUPER](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/myTVSUPER.lsr/_end_/myTVSUPER.list?target=surge-rule-set&type=rule-set) | 0668 | [myTVSUPER](https://rule.kelee.one/Loon/myTVSUPER.lsr) |
 | 0669 | [zhanqi](https://hub.myfu.cn/file/_start_/https://rule.kelee.one/Loon/zhanqi.lsr/_end_/zhanqi.list?target=surge-rule-set&type=rule-set) | 0669 | [zhanqi](https://rule.kelee.one/Loon/zhanqi.lsr) |
-| 0670 | [HongGuoDuanJu](https://raw.githubusercontent.com/yiyu12138/Rules/main/Surge/HongGuoDuanJu.list) | 0670 | — |
+| 0670 | [HongGuoDuanJu](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/HongGuoDuanJu.list) | 0670 | — |
