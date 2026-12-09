@@ -1,0 +1,14 @@
+# 规则名称: ZiYong
+# 规则统计: 11
+
+DOMAIN,api.palera.in,DIRECT
+DOMAIN,dns.alidns.com,DIRECT
+DOMAIN,play.googleapis.com,REJECT
+DOMAIN-SUFFIX,ac2026.live,DIRECT
+DOMAIN-SUFFIX,atrct.cn,DIRECT
+DOMAIN-SUFFIX,avhai.cn,DIRECT
+DOMAIN-SUFFIX,flowaccess.org,DIRECT
+DOMAIN-SUFFIX,fzxhmy.com,DIRECT
+DOMAIN-SUFFIX,myfu.cn,DIRECT
+DOMAIN-SUFFIX,syemby.com,DIRECT
+DOMAIN-SUFFIX,taotu.ink,DIRECT
