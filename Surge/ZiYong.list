@@ -1,14 +1,15 @@
 # 规则名称: ZiYong
 # 规则统计: 11
+# 说明: 外部规则集不带策略，整集统一由 RULE-SET 行的策略决定（建议 DIRECT）。
 
-DOMAIN,api.palera.in,DIRECT
-DOMAIN,dns.alidns.com,DIRECT
-DOMAIN,play.googleapis.com,REJECT
-DOMAIN-SUFFIX,ac2026.live,DIRECT
-DOMAIN-SUFFIX,atrct.cn,DIRECT
-DOMAIN-SUFFIX,avhai.cn,DIRECT
-DOMAIN-SUFFIX,flowaccess.org,DIRECT
-DOMAIN-SUFFIX,fzxhmy.com,DIRECT
-DOMAIN-SUFFIX,myfu.cn,DIRECT
-DOMAIN-SUFFIX,syemby.com,DIRECT
-DOMAIN-SUFFIX,taotu.ink,DIRECT
+DOMAIN,api.palera.in
+DOMAIN,dns.alidns.com
+DOMAIN,play.googleapis.com
+DOMAIN-SUFFIX,ac2026.live
+DOMAIN-SUFFIX,atrct.cn
+DOMAIN-SUFFIX,avhai.cn
+DOMAIN-SUFFIX,flowaccess.org
+DOMAIN-SUFFIX,fzxhmy.com
+DOMAIN-SUFFIX,myfu.cn
+DOMAIN-SUFFIX,syemby.com
+DOMAIN-SUFFIX,taotu.ink
