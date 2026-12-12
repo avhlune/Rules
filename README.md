@@ -1,7 +1,5 @@
 # Rules
 
-https://avhlune.github.io/Rules/
-
 - 电报：[Telegram](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Telegram.list)
 - 苹果：[Apple](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Apple.list)
 - 币安：[Binance](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Binance.list)
