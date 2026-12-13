@@ -1,0 +1,96 @@
+# 规则名称: Government
+# 用途: DIRECT 直连（规避银行/政务 App 的代理检测）
+# 更新日期: 2026-12-14
+# 规则数: 39
+# 来源: blackmatrix7/ios_rule_script (GovCN/12306)
+#       官方域名人工核对（国务院客户端/国家政务服务平台/浙里办/学信网/公积金 等）
+# 说明: DOMAIN-SUFFIX,gov.cn 已覆盖全部 *.gov.cn 政务域（含省级政务服务网、税务、医保、人社、12123）
+# ------------------------------------------------------------
+
+# ==================== 政务服务平台（*.gov.cn 全量覆盖） ====================
+# --- gov.cn 主域 (1) ---
+DOMAIN-SUFFIX,gov.cn
+
+
+# ==================== 国家级政务应用 ====================
+# --- 国务院客户端 / 中国政府网 (1) ---
+DOMAIN-SUFFIX,www.gov.cn
+
+# --- 国家政务服务平台 (1) ---
+DOMAIN-SUFFIX,gjzwfw.gov.cn
+
+# --- 12345 政务服务便民热线 (1) ---
+DOMAIN-SUFFIX,12345.gov.cn
+
+# --- 国家税务总局 / 个人所得税 (1) ---
+DOMAIN-SUFFIX,chinatax.gov.cn
+
+# --- 国家医保服务平台 (1) ---
+DOMAIN-SUFFIX,nhsa.gov.cn
+
+# --- 人社部 / 掌上12333 (3) ---
+DOMAIN-SUFFIX,12333.gov.cn
+DOMAIN-SUFFIX,m12333.cn
+DOMAIN-SUFFIX,mohrss.gov.cn
+
+# --- 交管12123 (1) ---
+DOMAIN-SUFFIX,122.gov.cn
+
+# --- 信用中国 (1) ---
+DOMAIN-SUFFIX,creditchina.gov.cn
+
+# --- 国家移民管理局 (1) ---
+DOMAIN-SUFFIX,nia.gov.cn
+
+# --- 外交部 / 中国领事 (1) ---
+DOMAIN-SUFFIX,mfa.gov.cn
+
+# --- 海关总署 (1) ---
+DOMAIN-SUFFIX,customs.gov.cn
+
+# --- 国资委 (1) ---
+DOMAIN-SUFFIX,sasac.gov.cn
+
+
+# ==================== 地方政务服务（示例，均已被 gov.cn 覆盖） ====================
+# --- 浙里办 (1) ---
+DOMAIN-SUFFIX,zjzwfw.gov.cn
+
+# --- 粤省事 (1) ---
+DOMAIN-SUFFIX,gdzwfw.gov.cn
+
+# --- 天府通办 (1) ---
+DOMAIN-SUFFIX,sczwfw.gov.cn
+
+# --- 冀时办 (1) ---
+DOMAIN-SUFFIX,hbzwfw.gov.cn
+
+
+# ==================== 公共服务（非 gov.cn 域） ====================
+# --- 学信网 (3) ---
+DOMAIN-SUFFIX,chsi.cn
+DOMAIN-SUFFIX,chsi.com
+DOMAIN-SUFFIX,chsi.com.cn
+
+# --- 上海公积金 (1) ---
+DOMAIN-SUFFIX,shgjj.com
+
+# --- 北京公积金 (1) ---
+DOMAIN-SUFFIX,bjgjj.com
+
+# --- 铁路12306 (15) ---
+DOMAIN-SUFFIX,12306.cn
+DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,95572.com
+DOMAIN-SUFFIX,china-railway.com.cn
+DOMAIN-SUFFIX,china-ric.com
+DOMAIN-SUFFIX,crct.com
+DOMAIN-SUFFIX,cre.cn
+DOMAIN-SUFFIX,crecc.com.cn
+DOMAIN-SUFFIX,creip.cn
+DOMAIN-SUFFIX,crscl.com.cn
+DOMAIN-SUFFIX,gzrailway.com.cn
+DOMAIN-SUFFIX,nntlj.com
+DOMAIN-SUFFIX,peoplerail.com
+DOMAIN-SUFFIX,rails.cn
+DOMAIN-SUFFIX,tdpress.com
