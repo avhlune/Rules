@@ -1,4 +1,3 @@
-# 来源: https://rule.kelee.one/Loon/Google.lsr | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list | https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Google.list | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
 # 生成日期: 2026-12-13
 # 规则数: 946
 DOMAIN,clientservices.googleapis.com

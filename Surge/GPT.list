@@ -1,4 +1,3 @@
-# 来源: https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/OpenAI.list | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list | https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/OpenAI.yaml
 # 生成日期: 2026-12-22
 # 规则数: 45
 DOMAIN,chat.openai.com.cdn.cloudflare.net

@@ -1,4 +1,3 @@
-# 来源: https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Anthropic.list | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Anthropic/Anthropic.list | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ClaudeAI.list | https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/Anthropic.yaml
 # 生成日期: 2026-12-22
 # 规则数: 41
 DOMAIN,anthropic-com.ghost.io

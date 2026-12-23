@@ -1,5 +1,4 @@
 # ChinaASN.list - 中国大陆 ASN 直连列表（IP-ASN, no-resolve）
-# 来源: avhlune/Module asn/ASN.China.sgmodule; 上游 VirgilClyne/GetSomeFries ruleset/ASN.China.list (commit 801f8bcb, 2025-06-06)
 # 生效 5076 条; 另有 188 条上游已注释条目原样保留
 # 用法: RULE-SET,<本文件>,DIRECT
 
