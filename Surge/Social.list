@@ -1,6 +1,6 @@
-# 生成日期: 2026-12-23
-# 说明: 国外社交平台聚合（X/Twitter、Facebook/Meta、Instagram、Threads、WhatsApp、Telegram、Discord、Reddit、TikTok、Snapchat、LinkedIn、Pinterest、Line、Signal、Tumblr、VK、Bluesky、Clubhouse、TruthSocial、Mastodon）
-# 规则数: 1056
+# 生成日期: 2026-12-24
+# 说明: 国外社交平台聚合（X/Twitter、Facebook/Meta、Instagram、Threads、WhatsApp、Discord、Reddit、TikTok、Snapchat、LinkedIn、Pinterest、Line、Signal、Tumblr、VK、Bluesky、Clubhouse、TruthSocial、Mastodon）
+# 规则数: 1007
 DOMAIN,api.snapkit.com
 DOMAIN,clubhouse.pubnub.com
 DOMAIN,clubhouseprod.s3.amazonaws.com
@@ -86,7 +86,6 @@ DOMAIN-SUFFIX,capcutcdn-us.com
 DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,careersatfb.com
 DOMAIN-SUFFIX,carstagram.com
-DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,cdn-vk.net
 DOMAIN-SUFFIX,cdn-vk.ru
 DOMAIN-SUFFIX,cdninstagram.com
@@ -97,10 +96,8 @@ DOMAIN-SUFFIX,click-url.com
 DOMAIN-SUFFIX,clubhouse.com
 DOMAIN-SUFFIX,clubhouseapi.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
-DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,como-hackearfacebook.com
 DOMAIN-SUFFIX,componentkit.org
-DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,dacebook.com
 DOMAIN-SUFFIX,dis.gd
@@ -454,7 +451,6 @@ DOMAIN-SUFFIX,fosebook.com
 DOMAIN-SUFFIX,fpacebook.com
 DOMAIN-SUFFIX,fqcebook.com
 DOMAIN-SUFFIX,fracebook.com
-DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,freeb.com
 DOMAIN-SUFFIX,freebasics.com
 DOMAIN-SUFFIX,freebasics.net
@@ -480,7 +476,6 @@ DOMAIN-SUFFIX,gacebook.com
 DOMAIN-SUFFIX,gameroom.com
 DOMAIN-SUFFIX,gcld-line.com
 DOMAIN-SUFFIX,gfacecbook.com
-DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,groups.com
 DOMAIN-SUFFIX,gyutte.site
@@ -503,7 +498,6 @@ DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,igsonar.com
 DOMAIN-SUFFIX,igtv.com
-DOMAIN-SUFFIX,imem.app
 DOMAIN-SUFFIX,imstagram.com
 DOMAIN-SUFFIX,imtagram.com
 DOMAIN-SUFFIX,insideok.ru
@@ -562,7 +556,6 @@ DOMAIN-SUFFIX,intgram.com
 DOMAIN-SUFFIX,ip6.static.sl-reverse.com
 DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
-DOMAIN-SUFFIX,iturrit.com
 DOMAIN-SUFFIX,joinclubhouse.com
 DOMAIN-SUFFIX,joinmastodon.org
 DOMAIN-SUFFIX,kingstagram.com
@@ -570,7 +563,6 @@ DOMAIN-SUFFIX,klik.me
 DOMAIN-SUFFIX,l-0005.dc-msedge.net
 DOMAIN-SUFFIX,l-0005.l-msedge.net
 DOMAIN-SUFFIX,labo.wovs.tk
-DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,licdn.cn
 DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,lin.ee
@@ -605,7 +597,6 @@ DOMAIN-SUFFIX,markzuckerberg.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,mastodon.online
 DOMAIN-SUFFIX,mastodon.social
-DOMAIN-SUFFIX,mbrx.app
 DOMAIN-SUFFIX,mcrouter.net
 DOMAIN-SUFFIX,mcrouter.org
 DOMAIN-SUFFIX,messenger.com
@@ -750,7 +741,6 @@ DOMAIN-SUFFIX,powersunitedvr.com
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,pyrobot.org
-DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,reachtheworldonfacebook.com
 DOMAIN-SUFFIX,react.com
 DOMAIN-SUFFIX,reactjs.com
@@ -796,27 +786,13 @@ DOMAIN-SUFFIX,snapkit.co
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,sportsfacebook.com
 DOMAIN-SUFFIX,sportstream.com
-DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,submarin.online
 DOMAIN-SUFFIX,supportfacebook.com
 DOMAIN-SUFFIX,sushi.ski
-DOMAIN-SUFFIX,swiftgram.app
 DOMAIN-SUFFIX,t.co
-DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,tdesktop.com
-DOMAIN-SUFFIX,telega.one
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,telegram-cdn.org
-DOMAIN-SUFFIX,telegram.dog
-DOMAIN-SUFFIX,telegram.me
-DOMAIN-SUFFIX,telegram.org
-DOMAIN-SUFFIX,telegram.space
-DOMAIN-SUFFIX,telegramdownload.com
-DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,tellapart.com
 DOMAIN-SUFFIX,terragraph.com
 DOMAIN-SUFFIX,tfbnw.net
-DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,thefacebook.com
 DOMAIN-SUFFIX,thefacebook.net
 DOMAIN-SUFFIX,thefind.com
@@ -858,8 +834,6 @@ DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tlivecdn.com
 DOMAIN-SUFFIX,tlivepush.com
 DOMAIN-SUFFIX,tmblr.co
-DOMAIN-SUFFIX,ton.org
-DOMAIN-SUFFIX,toncenter.com
 DOMAIN-SUFFIX,toplayerserver.com
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,trk.bonsa.net
@@ -894,11 +868,9 @@ DOMAIN-SUFFIX,twtrdns.net
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
-DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tzvbfs.com
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
-DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,vk-analytics.ru
@@ -935,7 +907,6 @@ DOMAIN-SUFFIX,vkuservideo.com
 DOMAIN-SUFFIX,vkuservideo.net
 DOMAIN-SUFFIX,vkuservideo.ru
 DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,walletbot.me
 DOMAIN-SUFFIX,watchanimeattheoffice.com
 DOMAIN-SUFFIX,web-instagram.net
 DOMAIN-SUFFIX,whatsapp-plus.info
@@ -968,8 +939,6 @@ DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,musical.ly
-DOMAIN-KEYWORD,nicegram
-DOMAIN-KEYWORD,telegram
 DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,ttcdn-tos.
 DOMAIN-KEYWORD,twitter
@@ -979,14 +948,12 @@ IP-CIDR,18.194.0.0/15,no-resolve
 IP-CIDR,54.242.0.0/15,no-resolve
 IP-CIDR,69.171.0.0/16,no-resolve
 IP-CIDR,75.126.0.0/16,no-resolve
-IP-CIDR,91.108.0.0/16,no-resolve
 IP-CIDR,108.168.0.0/16,no-resolve
 IP-CIDR,174.37.0.0/16,no-resolve
 IP-CIDR,129.134.0.0/17,no-resolve
 IP-CIDR,147.92.128.0/17,no-resolve
 IP-CIDR,157.240.0.0/17,no-resolve
 IP-CIDR,184.173.128.0/17,no-resolve
-IP-CIDR,5.28.192.0/18,no-resolve
 IP-CIDR,31.13.64.0/18,no-resolve
 IP-CIDR,173.252.64.0/18,no-resolve
 IP-CIDR,69.195.160.0/19,no-resolve
@@ -995,7 +962,6 @@ IP-CIDR,209.237.192.0/19,no-resolve
 IP-CIDR,66.220.144.0/20,no-resolve
 IP-CIDR,69.63.176.0/20,no-resolve
 IP-CIDR,125.209.208.0/20,no-resolve
-IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,31.13.24.0/21,no-resolve
 IP-CIDR,104.244.40.0/21,no-resolve
 IP-CIDR,108.177.8.0/21,no-resolve
@@ -1012,15 +978,12 @@ IP-CIDR,199.16.156.0/22,no-resolve
 IP-CIDR,199.59.148.0/22,no-resolve
 IP-CIDR,202.160.128.0/22,no-resolve
 IP-CIDR,204.15.20.0/22,no-resolve
-IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,119.235.232.0/23,no-resolve
 IP-CIDR,119.235.236.0/23,no-resolve
-IP-CIDR,109.239.140.0/24,no-resolve
 IP-CIDR,119.235.235.0/24,no-resolve
 IP-CIDR,125.6.146.0/24,no-resolve
 IP-CIDR,125.6.149.0/24,no-resolve
 IP-CIDR,125.6.190.0/24,no-resolve
-IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,203.104.103.0/24,no-resolve
 IP-CIDR,203.174.77.0/24,no-resolve
 IP-CIDR,203.174.66.64/26,no-resolve
@@ -1041,19 +1004,7 @@ IP-CIDR,54.173.34.141/32,no-resolve
 IP-CIDR,54.235.23.242/32,no-resolve
 IP-CIDR,125.209.252.103/32,no-resolve
 IP-CIDR,125.209.252.208/32,no-resolve
-IP-CIDR,139.59.210.98/32,no-resolve
 IP-CIDR,169.45.248.118/32,no-resolve
-IP-CIDR,194.221.250.50/32,no-resolve
-IP-CIDR,196.55.216.167/32,no-resolve
-IP-CIDR6,2a0a:f280::/29,no-resolve
-IP-CIDR6,2001:b28:f23c::/47,no-resolve
-IP-CIDR6,2001:67c:4e8::/48,no-resolve
-IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-ASN,11983,no-resolve
 IP-ASN,138699,no-resolve
-IP-ASN,211157,no-resolve
 IP-ASN,32934,no-resolve
-IP-ASN,44907,no-resolve
-IP-ASN,59930,no-resolve
-IP-ASN,62014,no-resolve
-IP-ASN,62041,no-resolve
