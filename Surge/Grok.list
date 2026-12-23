@@ -1,9 +1,26 @@
-# 来源: https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Grok.list | https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/xAI.yaml | https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai | https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/x-ai.list
+# 来源: https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Grok.list | https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Cursor.list | https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/xAI.yaml | https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai | https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/x-ai.list | https://raw.githubusercontent.com/HotKids/Rules/master/Surge/RULE-SET/xAI.list | https://cursor.com/docs/enterprise/network-configuration | https://cursor.com/help/troubleshooting/sign-in-domains
 # 生成日期: 2026-12-23
-# 规则数: 6
+# 说明: Grok/xAI + Grok Build（Cursor 已并入 SpaceX，cursor.com/cursor.sh 等一并收录）
+# 规则数: 22
+DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
+DOMAIN,cursor.blob.core.windows.net
+DOMAIN-SUFFIX,anysphere.inc
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacex.ai
 DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,x.ai
+PROCESS-NAME,Cursor
+PROCESS-NAME,Cursor.exe
+PROCESS-NAME,Grok
+PROCESS-NAME,Grok.exe
+PROCESS-NAME,cursor
+PROCESS-NAME,grok
