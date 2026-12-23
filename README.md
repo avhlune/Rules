@@ -8,6 +8,7 @@
 - 电报：[Telegram](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Telegram.list)
 - Gemini：[Gemini](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Gemini.list)
 - GPT：[GPT](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/GPT.list)
+- Grok：[Grok](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Grok.list)
 - 谷歌：[Google](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Google.list)
 - Muse：[Muse](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Muse.list)
 - 欧易：[OKX](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/OKX.list)

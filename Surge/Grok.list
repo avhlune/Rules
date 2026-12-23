@@ -1,0 +1,9 @@
+# 来源: https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Grok.list | https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/xAI.yaml | https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai | https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/loon/x-ai.list
+# 生成日期: 2026-12-23
+# 规则数: 6
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,x.ai
