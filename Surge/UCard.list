@@ -1,6 +1,7 @@
 # 生成日期: 2026-12-26
-# 说明: U卡（Bybit 全域 + Stripe Link 等，Bybit 域名含 App 实测 bybit.biz / bybdc6.com / byd3c3.com / byabcd.com 等）
-# 规则数: 24
+# 说明: U卡（Bybit + Gate 防封锁域名 + Stripe Link）
+# 规则数: 55
+DOMAIN-SUFFIX,bxjddjt.com
 DOMAIN-SUFFIX,byabcd.com
 DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,byapis.com
@@ -19,9 +20,39 @@ DOMAIN-SUFFIX,bycsi.com
 DOMAIN-SUFFIX,byd3c3.com
 DOMAIN-SUFFIX,bymj.io
 DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,csrqoa.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,freshmarkethome.com
+DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gate.tv
+DOMAIN-SUFFIX,gate.us
+DOMAIN-SUFFIX,gateapi.io
+DOMAIN-SUFFIX,gatebase.center
+DOMAIN-SUFFIX,gatedata.org
+DOMAIN-SUFFIX,gatedataimg.com
+DOMAIN-SUFFIX,gatedns.net
+DOMAIN-SUFFIX,gateimg.com
+DOMAIN-SUFFIX,gateio.im
+DOMAIN-SUFFIX,gateio.io
+DOMAIN-SUFFIX,gateio.live
+DOMAIN-SUFFIX,gateio.services
+DOMAIN-SUFFIX,gateio.ws
+DOMAIN-SUFFIX,gateweb3.cc
+DOMAIN-SUFFIX,gposts.net
+DOMAIN-SUFFIX,ldd678.com
 DOMAIN-SUFFIX,link.co
 DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,onelink.com
+DOMAIN-SUFFIX,panpno.com
+DOMAIN-SUFFIX,scvqzgy.com
+DOMAIN-SUFFIX,smartappnet.net
+DOMAIN-SUFFIX,studiotv.net
+DOMAIN-SUFFIX,tsarvgh.com
+DOMAIN-SUFFIX,web3gate.io
 DOMAIN-SUFFIX,wsot2022.com
+DOMAIN-SUFFIX,wzchjq.com
+DOMAIN-SUFFIX,xtwlps.com
+DOMAIN-SUFFIX,zhaqby.com
+DOMAIN-SUFFIX,zudanje.com
