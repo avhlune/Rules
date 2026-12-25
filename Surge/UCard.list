@@ -1,7 +1,27 @@
 # 生成日期: 2026-12-26
-# 说明: U卡（Stripe Link 一键支付 + Bybit）
-# 规则数: 4
+# 说明: U卡（Bybit 全域 + Stripe Link 等，Bybit 域名含 App 实测 bybit.biz / bybdc6.com / byd3c3.com / byabcd.com 等）
+# 规则数: 24
+DOMAIN-SUFFIX,byabcd.com
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,link.co
 DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,onelink.com
+DOMAIN-SUFFIX,wsot2022.com
