@@ -1,0 +1,7 @@
+# 规则名称: Link
+# 生成日期: 2026-12-26
+# 规则数: 3
+# 说明: Stripe Link 一键支付
+DOMAIN-SUFFIX,link.co
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,onelink.com
