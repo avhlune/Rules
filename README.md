@@ -11,6 +11,7 @@
 - Grok：[Grok](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Grok.list)
 - 谷歌：[Google](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Google.list)
 - 国外社交：[Social](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Social.list)
+- Link：[Link](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Link.list)
 - Muse：[Muse](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Muse.list)
 - 欧易：[OKX](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/OKX.list)
 - 苹果：[Apple](https://raw.githubusercontent.com/avhlune/Rules/main/Surge/Apple.list)
